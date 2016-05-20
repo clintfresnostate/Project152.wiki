@@ -1,7 +1,29 @@
-Bravo! Great to celebrate that github is finally on.
+**Minimum Requirements**
+(The guaranteed requirements)
 
-Let's see how many days to take ALL of your teammates to view my message here.
-if you see it, edit something below.
---------------------
++Merchant System
+	-Purchasable Items
+	-Purchasable Fighters
++Leveling System
++Finalized AI Combat
+	-Make it so they can attack
++Player "Home Base"
++Fighter Abilities
++Tutorial Document
++Key Binding Document
++Main Menu Widget
++In-game Widget
++Save/Load Feature
 
-Clint was here
+**Maximum Requirements**
+
++Stat system
++Multiple Fighter Abilities
++Tutorial Level
+
+**Stretch Goals**
++Various Level Designs and Obstacles
++Purchasable Armor
++Advanced AI w/ Unique Abilities
++Bosses
++Multiple Save Slots
