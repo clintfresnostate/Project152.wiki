@@ -70,3 +70,11 @@
 -Scales with Mods when in combat    
 -Saves stats to the item  
 
+**Animations**  
+-All animations and characters were drawn in inkscape  
+-Animations were animated in spriter and imported into Ue4 
+-4 Different characters to choose from  
+
+**Level Design**  
+-Safe House where there is no combat  
+-Combat Zone (Grid)   
