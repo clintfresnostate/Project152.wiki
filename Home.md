@@ -56,17 +56,17 @@
 
 **Level**  
 -Level Entrance is marked by green (walk in with characters equipped to start combat)    
--Level Exit is marked with red   
--20 different levels to choose from, each getting harder
+-Level Exit is marked with red     
+-20 different levels to choose from, each getting harder  
 
 **AI**  
 -A* Pathing Algorithm used to generate the best path on our grid system  
 -Generates Targets depending on distance/health and will move if needed.    
 
 **RPG Stat System**  
--Have 5 different main stats  
--On level up you can assign 3 new points to each attribute  
--Experience level requirement grows linearly 
--Scales with Mods when in combat 
+-Have 5 different main stats   
+-On level up you can assign 3 new points to each attribute   
+-Experience level requirement grows linearly  
+-Scales with Mods when in combat    
 -Saves stats to the item  
 
