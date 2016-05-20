@@ -22,7 +22,7 @@
    -heal  
 +Tutorial Level  
 
-**Stretch Goals**
+**Stretch Goals**  
 +Various Level Designs and Obstacles  
 +Purchasable Armor  
 +Advanced AI w/ Unique Abilities  
