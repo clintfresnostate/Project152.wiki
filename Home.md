@@ -45,7 +45,7 @@
 -When the player clicks Attack, he/she will be able to see all the tiles a character can attack  
 -The choice is then selected by double clicking a tile with an Enemy character inside  
 
-**Inventory System**  
+**--Inventory System--**  
 -Implemented Drag and Drop for easy to use functionality  
 -Allows equipping 3 Characters and 9 Mod slots as well as 16 general inventory  
 -Allows Un-equipping characters and mods  
@@ -54,27 +54,30 @@
 -A marketplace where you can buy and sell items   
 -Have to buy characters at the game start in order to engage in combat   
 
-**Level**  
+**--Level Design--**  
+-Safe House where there is no combat  
+-Combat Zone (Grid)  
+-Entrance/Exit to level  
+
+**--Level--**  
 -Level Entrance is marked by green (walk in with characters equipped to start combat)    
 -Level Exit is marked with red     
 -20 different levels to choose from, each getting harder  
 
-**AI**  
+**--AI--**  
 -A* Pathing Algorithm used to generate the best path on our grid system  
 -Generates Targets depending on distance/health and will move if needed.    
 
-**RPG Stat System**  
+**--RPG Stat System--**  
 -Have 5 different main stats   
 -On level up you can assign 3 new points to each attribute   
 -Experience level requirement grows linearly  
 -Scales with Mods when in combat    
 -Saves stats to the item  
 
-**Animations**  
+**--Animations--**  
 -All animations and characters were drawn in inkscape  
 -Animations were animated in spriter and imported into Ue4 
 -4 Different characters to choose from  
 
-**Level Design**  
--Safe House where there is no combat  
--Combat Zone (Grid)   
+   
