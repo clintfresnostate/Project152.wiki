@@ -32,7 +32,7 @@
 **-----Combat System-----**  
 -Turn Based Combat  
 -One turn per character  
--On each turn the player can either move or attack and do each once 
+-On each turn the player can either move or attack and do each once   
 -3v3 Team DeathMatch (first team to kill the other team wins)  
 
 **Movement**  
