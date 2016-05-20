@@ -29,7 +29,7 @@
 +Bosses  
 +Multiple Save Slots  
 
-**-----Combat System-----**
+**-----Combat System-----**  
 -Turn Based Combat  
 -One turn per character  
 -On each turn the player can either move or attack and do each once 
@@ -57,7 +57,7 @@
 **Level**
 -Level Entrance is marked by green (walk in with characters equipped to start combat)  
 -Level Exit is marked with red  
-- 20 different levels to choose from, each getting harder
+-20 different levels to choose from, each getting harder
 
 **AI**
 -A* Pathing Algorithm used to generate the best path on our grid system
